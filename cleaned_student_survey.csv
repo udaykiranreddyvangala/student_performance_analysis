@@ -1,0 +1,189 @@
+gender,average_daily_study_time_hours,preferred_study_method,attendance_percentage,average_sleep_duration_per_night,frequency_of_exercise,average_screen_time_per_day_hours,stress_level,main_source_of_stress,age,branch,year_of_study,latest_cgpa,ways_of_coping_with_stress_listening to music,ways_of_coping_with_stress_gaming,ways_of_coping_with_stress_meditation,ways_of_coping_with_stress_none,ways_of_coping_with_stress_reading,ways_of_coping_with_stress_sports/physical activity,ways_of_coping_with_stress_talking to friends/family,ways_of_coping_with_stress_meditation/yoga
+male,more than 4 hours,online videos,75-90%,6-8 hours,daily,5-7 hours,8,academics,22,te,3,7.0-8.0,1,0,0,0,0,1,0,0
+male,1-2 hours,solo study,75-90%,6-8 hours,never,3-5 hours,8,academics,19,industrial and production engineering,1,7.0-8.0,1,0,0,0,0,0,1,0
+male,more than 4 hours,online videos,75-90%,6-8 hours,never,3-5 hours,3,financial,19,information technology,1,7.0-8.0,1,0,0,0,0,1,1,0
+female,2-4 hours,solo study,above 90%,6-8 hours,daily,5-7 hours,8,academics,21,mechanical engineering,4,7.0-8.0,1,0,0,0,0,0,0,0
+male,1-2 hours,online videos,75-90%,more than 8 hours,never,more than 7 hours,5,social,22,civil engineering,2,8.0-9.0,1,0,0,0,0,0,0,0
+female,1-2 hours,solo study,above 90%,6-8 hours,weekly,5-7 hours,9,academics,21,mechanical engineering,3,8.0-9.0,1,0,0,0,0,0,0,0
+male,more than 4 hours,solo study,75-90%,6-8 hours,2-3 times a week,more than 7 hours,7,personal,22,information technology,1,8.0-9.0,1,0,0,0,0,1,1,0
+male,less than 1 hour,online videos,75-90%,more than 8 hours,weekly,5-7 hours,4,personal,21,industrial and production engineering,3,7.0-8.0,1,0,0,0,0,0,1,0
+male,2-4 hours,solo study,75-90%,less than  5 hours,daily,more than 7 hours,10,academics,19,civil engineering,4,7.0-8.0,1,0,0,0,0,1,1,0
+female,2-4 hours,online videos,75-90%,6-8 hours,weekly,5-7 hours,7,personal,20,computer science engineering,3,6.0-7.0,1,0,0,0,0,0,0,0
+male,1-2 hours,online videos,75-90%,6-8 hours,2-3 times a week,3-5 hours,9,academics,20,computer science engineering,3,7.0-8.0,1,1,0,0,0,0,0,0
+female,1-2 hours,solo study,75-90%,5-6 hours,weekly,3-5 hours,8,academics,21,mechanical engineering,1,9.0-10.0,1,0,0,0,0,0,1,0
+male,less than 1 hour,solo study,above 90%,6-8 hours,daily,more than 7 hours,1,academics,22,te,2,8.0-9.0,0,0,0,0,0,1,0,0
+male,1-2 hours,online videos,75-90%,6-8 hours,daily,5-7 hours,4,personal,20,industrial and production engineering,3,7.0-8.0,0,1,0,0,0,1,0,0
+male,2-4 hours,solo study,75-90%,6-8 hours,weekly,more than 7 hours,6,academics,19,mechanical engineering,4,8.0-9.0,1,1,0,0,0,0,0,0
+male,1-2 hours,solo study,75-90%,5-6 hours,2-3 times a week,5-7 hours,6,financial,20,data science and engineering,3,7.0-8.0,1,1,0,0,0,1,1,0
+male,2-4 hours,online videos,75-90%,6-8 hours,weekly,5-7 hours,7,academics,22,data science and engineering,4,7.0-8.0,0,0,0,0,0,1,0,0
+female,2-4 hours,online videos,above 90%,5-6 hours,daily,less than 3 hours,6,academics,21,ice,4,8.0-9.0,1,0,0,0,0,1,1,0
+female,2-4 hours,solo study,above 90%,6-8 hours,never,5-7 hours,7,academics,19,mechanical engineering,4,6.0-7.0,1,0,0,0,0,0,0,0
+male,2-4 hours,group study,above 90%,6-8 hours,2-3 times a week,3-5 hours,6,academics,21,ice,4,7.0-8.0,1,1,0,0,0,1,1,1
+male,1-2 hours,solo study,75-90%,6-8 hours,weekly,3-5 hours,5,personal,22,data science and engineering,1,7.0-8.0,1,0,0,0,0,0,0,0
+male,2-4 hours,online videos,60-75%,5-6 hours,daily,3-5 hours,6,academics,20,computer science engineering,1,8.0-9.0,0,0,0,0,0,1,1,0
+female,2-4 hours,online videos,75-90%,less than  5 hours,daily,less than 3 hours,7,academics,21,industrial and production engineering,1,7.0-8.0,1,0,0,0,0,0,0,0
+male,less than 1 hour,online videos,60-75%,6-8 hours,daily,5-7 hours,2,academics,21,civil engineering,4,8.0-9.0,0,0,0,0,0,1,0,0
+female,1-2 hours,online videos,75-90%,6-8 hours,weekly,more than 7 hours,8,academics,22,computer science engineering,1,6.0-7.0,1,0,0,0,0,0,1,1
+male,2-4 hours,solo study,75-90%,5-6 hours,2-3 times a week,5-7 hours,6,academics,19,ice,1,7.0-8.0,1,1,0,0,0,0,0,0
+male,less than 1 hour,solo study,75-90%,6-8 hours,2-3 times a week,more than 7 hours,5,academics,19,civil engineering,4,7.0-8.0,1,1,0,0,0,1,1,0
+male,2-4 hours,solo study,60-75%,more than 8 hours,2-3 times a week,3-5 hours,4,financial,22,data science and engineering,2,7.0-8.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,solo study,60-75%,6-8 hours,2-3 times a week,3-5 hours,5,academics,19,information technology,2,7.0-8.0,1,0,0,0,0,1,1,0
+female,1-2 hours,solo study,above 90%,5-6 hours,never,3-5 hours,6,academics,20,te,2,8.0-9.0,1,0,0,0,0,0,1,0
+male,more than 4 hours,solo study,above 90%,6-8 hours,2-3 times a week,3-5 hours,6,academics,22,mechanical engineering,2,7.0-8.0,1,0,0,0,0,1,1,0
+male,1-2 hours,online videos,75-90%,6-8 hours,never,5-7 hours,5,nope,19,data science and engineering,2,7.0-8.0,1,0,0,0,0,0,0,0
+male,2-4 hours,textbooks/notes,above 90%,6-8 hours,2-3 times a week,3-5 hours,8,academics,20,industrial and production engineering,2,7.0-8.0,1,1,0,0,0,0,1,0
+male,less than 1 hour,textbooks/notes,below 60%,more than 8 hours,daily,more than 7 hours,10,financial,19,ice,3,6.0-7.0,0,0,0,0,0,1,0,0
+female,1-2 hours,online videos,75-90%,5-6 hours,weekly,3-5 hours,8,academics,19,civil engineering,2,7.0-8.0,1,0,0,0,0,0,1,0
+male,more than 4 hours,solo study,above 90%,less than  5 hours,daily,3-5 hours,10,personal,21,computer science engineering,4,7.0-8.0,0,0,0,1,0,0,0,0
+male,more than 4 hours,solo study,above 90%,6-8 hours,never,3-5 hours,8,academics,22,ice,3,8.0-9.0,1,0,0,0,0,0,0,0
+female,1-2 hours,solo study,75-90%,6-8 hours,never,5-7 hours,7,academics,21,data science and engineering,2,7.0-8.0,1,0,0,0,0,0,1,0
+male,1-2 hours,coaching,below 75%,6-8 hours,never,3-5 hours,5,academics,21,te,3,6.0-7.0,0,0,0,0,0,1,0,0
+male,1-2 hours,coaching,below 75%,6-8 hours,weekly,3-5 hours,6,academics,20,mechanical engineering,4,7.0-8.0,0,0,0,0,0,1,0,0
+male,2-4 hours,online videos,above 90%,6-8 hours,daily,3-5 hours,9,academics,22,ice,4,8.0-9.0,0,0,1,0,0,0,0,0
+female,2-4 hours,group study,below 75%,6-8 hours,weekly,3-5 hours,3,academics,20,information technology,4,7.0-8.0,0,0,0,0,0,1,0,0
+male,2-4 hours,online videos,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,22,mechanical engineering,3,7.0-8.0,0,0,0,0,0,0,1,0
+female,2-4 hours,group study,above 90%,6-8 hours,weekly,3-5 hours,10,academics,20,data science and engineering,3,7.0-8.0,1,0,0,0,0,0,0,0
+male,more than 4 hours,online videos,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,6,academics,22,computer science engineering,3,7.0-8.0,0,0,1,0,0,0,0,0
+female,1-2 hours,online videos,75-90%,6-8 hours,daily,3-5 hours,6,academics,21,information technology,3,7.0-8.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,online videos,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,6,academics,20,data science and engineering,3,7.0-8.0,0,0,0,0,0,0,1,0
+male,less than 1 hour,online videos,above 90%,6-8 hours,weekly,3-5 hours,9,academics,22,mechanical engineering,4,7.0-8.0,0,0,1,0,0,0,0,0
+female,less than 1 hour,coaching,above 90%,6-8 hours,daily,3-5 hours,2,academics,19,civil engineering,3,6.0-7.0,0,0,0,0,1,0,0,0
+male,1-2 hours,solo study,75-90%,6-8 hours,daily,3-5 hours,2,academics,19,information technology,3,9.0-10.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,online videos,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,9,academics,21,data science and engineering,2,9.0-10.0,0,0,1,0,0,0,0,0
+female,1-2 hours,solo study,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,19,computer science engineering,4,7.0-8.0,0,0,0,0,0,0,1,0
+female,1-2 hours,online videos,below 75%,6-8 hours,never,3-5 hours,10,academics,22,industrial and production engineering,2,7.0-8.0,0,0,1,0,0,0,0,0
+male,less than 1 hour,solo study,below 75%,6-8 hours,never,3-5 hours,1,academics,19,computer science engineering,2,7.0-8.0,0,0,0,0,0,1,0,0
+female,less than 1 hour,group study,below 75%,6-8 hours,daily,3-5 hours,5,academics,20,te,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,2-4 hours,online videos,above 90%,6-8 hours,never,3-5 hours,2,academics,20,civil engineering,4,6.0-7.0,1,0,0,0,0,0,0,0
+male,more than 4 hours,solo study,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,10,academics,22,te,1,7.0-8.0,0,0,0,0,0,1,0,0
+male,more than 4 hours,group study,75-90%,6-8 hours,daily,3-5 hours,9,academics,20,mechanical engineering,2,8.0-9.0,0,0,0,0,0,0,1,0
+female,1-2 hours,coaching,below 75%,6-8 hours,never,3-5 hours,2,academics,20,data science and engineering,1,7.0-8.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,group study,75-90%,6-8 hours,weekly,3-5 hours,8,academics,19,computer science engineering,2,7.0-8.0,0,0,0,0,1,0,0,0
+male,1-2 hours,coaching,below 75%,6-8 hours,daily,3-5 hours,9,academics,20,information technology,2,7.0-8.0,1,0,0,0,0,0,0,0
+male,2-4 hours,group study,below 75%,6-8 hours,daily,3-5 hours,1,academics,21,te,4,7.0-8.0,0,0,0,0,0,1,0,0
+female,less than 1 hour,coaching,below 75%,6-8 hours,weekly,3-5 hours,6,academics,20,ice,2,7.0-8.0,1,0,0,0,0,0,0,0
+male,less than 1 hour,group study,75-90%,6-8 hours,weekly,3-5 hours,6,academics,19,civil engineering,4,7.0-8.0,1,0,0,0,0,0,0,0
+female,less than 1 hour,solo study,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,1,academics,19,ice,4,8.0-9.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,online videos,below 75%,6-8 hours,daily,3-5 hours,1,academics,22,mechanical engineering,3,7.0-8.0,0,0,0,0,1,0,0,0
+female,more than 4 hours,solo study,above 90%,6-8 hours,never,3-5 hours,9,academics,19,data science and engineering,2,7.0-8.0,0,0,0,0,0,0,1,0
+female,less than 1 hour,group study,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,22,computer science engineering,1,9.0-10.0,0,0,0,0,0,0,1,0
+male,less than 1 hour,solo study,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,3,academics,20,te,2,7.0-8.0,0,0,0,0,1,0,0,0
+female,less than 1 hour,online videos,below 75%,6-8 hours,never,3-5 hours,4,academics,19,te,1,8.0-9.0,0,0,0,0,1,0,0,0
+male,more than 4 hours,solo study,below 75%,6-8 hours,weekly,3-5 hours,7,academics,21,civil engineering,1,7.0-8.0,0,0,0,0,0,1,0,0
+male,2-4 hours,group study,above 90%,6-8 hours,daily,3-5 hours,5,academics,19,ice,3,7.0-8.0,0,0,1,0,0,0,0,0
+male,1-2 hours,coaching,below 75%,6-8 hours,daily,3-5 hours,3,academics,19,civil engineering,1,7.0-8.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,group study,below 75%,6-8 hours,never,3-5 hours,10,academics,21,information technology,1,8.0-9.0,0,0,0,0,0,1,0,0
+female,2-4 hours,solo study,below 75%,6-8 hours,weekly,3-5 hours,2,academics,20,industrial and production engineering,2,8.0-9.0,0,0,0,0,0,1,0,0
+female,more than 4 hours,coaching,above 90%,6-8 hours,never,3-5 hours,1,academics,19,data science and engineering,3,9.0-10.0,0,0,1,0,0,0,0,0
+female,2-4 hours,online videos,75-90%,6-8 hours,weekly,3-5 hours,8,academics,21,te,3,7.0-8.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,group study,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,3,academics,21,ice,1,8.0-9.0,0,0,1,0,0,0,0,0
+male,2-4 hours,group study,below 75%,6-8 hours,weekly,3-5 hours,8,academics,21,ice,2,7.0-8.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,coaching,below 75%,6-8 hours,never,3-5 hours,6,academics,22,civil engineering,3,8.0-9.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,group study,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,6,academics,19,computer science engineering,1,9.0-10.0,0,0,0,0,1,0,0,0
+male,more than 4 hours,group study,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,3,academics,19,information technology,1,7.0-8.0,0,0,0,0,0,1,0,0
+male,2-4 hours,online videos,below 75%,6-8 hours,weekly,3-5 hours,8,academics,22,data science and engineering,4,8.0-9.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,group study,above 90%,6-8 hours,daily,3-5 hours,4,academics,22,information technology,4,8.0-9.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,online videos,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,21,information technology,3,7.0-8.0,0,0,0,0,1,0,0,0
+male,1-2 hours,solo study,75-90%,6-8 hours,daily,3-5 hours,9,academics,20,mechanical engineering,3,8.0-9.0,1,0,0,0,0,0,0,0
+male,less than 1 hour,group study,75-90%,6-8 hours,never,3-5 hours,6,academics,20,information technology,3,8.0-9.0,0,0,0,0,0,1,0,0
+female,1-2 hours,solo study,below 75%,6-8 hours,daily,3-5 hours,8,academics,22,te,1,9.0-10.0,0,0,0,0,0,0,1,0
+female,1-2 hours,group study,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,3,academics,20,mechanical engineering,1,9.0-10.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,online videos,above 90%,6-8 hours,weekly,3-5 hours,10,academics,21,civil engineering,3,7.0-8.0,0,0,1,0,0,0,0,0
+male,1-2 hours,online videos,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,1,academics,21,information technology,1,6.0-7.0,0,0,0,0,0,1,0,0
+male,less than 1 hour,group study,above 90%,6-8 hours,never,3-5 hours,8,academics,22,data science and engineering,3,7.0-8.0,0,0,0,0,0,0,1,0
+female,2-4 hours,online videos,below 75%,6-8 hours,weekly,3-5 hours,8,academics,21,civil engineering,4,8.0-9.0,0,0,0,0,0,0,1,0
+female,2-4 hours,coaching,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,10,academics,22,industrial and production engineering,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,2-4 hours,solo study,above 90%,6-8 hours,daily,3-5 hours,9,academics,21,data science and engineering,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,less than 1 hour,solo study,below 75%,6-8 hours,daily,3-5 hours,5,academics,20,data science and engineering,3,8.0-9.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,coaching,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,2,academics,20,mechanical engineering,2,7.0-8.0,0,0,1,0,0,0,0,0
+female,more than 4 hours,group study,above 90%,6-8 hours,daily,3-5 hours,8,academics,22,ice,2,7.0-8.0,0,0,0,0,1,0,0,0
+female,less than 1 hour,online videos,below 75%,6-8 hours,weekly,3-5 hours,9,academics,20,data science and engineering,4,8.0-9.0,0,0,0,0,0,1,0,0
+female,more than 4 hours,online videos,75-90%,6-8 hours,weekly,3-5 hours,9,academics,21,civil engineering,3,7.0-8.0,0,0,1,0,0,0,0,0
+male,less than 1 hour,group study,75-90%,6-8 hours,weekly,3-5 hours,4,academics,20,te,4,7.0-8.0,0,0,0,0,0,1,0,0
+male,less than 1 hour,coaching,above 90%,6-8 hours,never,3-5 hours,2,academics,19,industrial and production engineering,4,8.0-9.0,0,0,1,0,0,0,0,0
+female,1-2 hours,solo study,below 75%,6-8 hours,never,3-5 hours,6,academics,21,computer science engineering,1,6.0-7.0,0,0,0,0,0,1,0,0
+male,1-2 hours,coaching,75-90%,6-8 hours,weekly,3-5 hours,3,academics,19,computer science engineering,2,7.0-8.0,0,0,0,0,0,1,0,0
+female,more than 4 hours,online videos,above 90%,6-8 hours,daily,3-5 hours,1,academics,22,te,1,8.0-9.0,0,0,1,0,0,0,0,0
+female,2-4 hours,solo study,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,4,academics,22,industrial and production engineering,4,8.0-9.0,0,0,1,0,0,0,0,0
+female,2-4 hours,online videos,75-90%,6-8 hours,never,3-5 hours,9,academics,19,te,1,9.0-10.0,0,0,1,0,0,0,0,0
+female,more than 4 hours,group study,75-90%,6-8 hours,never,3-5 hours,9,academics,22,mechanical engineering,2,7.0-8.0,0,0,0,0,0,0,1,0
+male,1-2 hours,online videos,below 75%,6-8 hours,never,3-5 hours,6,academics,21,te,3,8.0-9.0,0,0,1,0,0,0,0,0
+male,2-4 hours,online videos,above 90%,6-8 hours,daily,3-5 hours,2,academics,20,data science and engineering,4,6.0-7.0,0,0,0,0,1,0,0,0
+female,2-4 hours,online videos,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,6,academics,19,computer science engineering,2,8.0-9.0,1,0,0,0,0,0,0,0
+male,less than 1 hour,coaching,75-90%,6-8 hours,never,3-5 hours,7,academics,20,ice,1,8.0-9.0,0,0,1,0,0,0,0,0
+male,1-2 hours,group study,above 90%,6-8 hours,daily,3-5 hours,4,academics,19,ice,1,9.0-10.0,1,0,0,0,0,0,0,0
+female,1-2 hours,online videos,above 90%,6-8 hours,daily,3-5 hours,1,academics,20,te,3,7.0-8.0,0,0,0,0,0,0,1,0
+male,2-4 hours,group study,75-90%,6-8 hours,weekly,3-5 hours,7,academics,19,computer science engineering,2,7.0-8.0,0,0,0,0,0,0,1,0
+male,1-2 hours,online videos,above 90%,6-8 hours,daily,3-5 hours,5,academics,21,ice,2,6.0-7.0,0,0,1,0,0,0,0,0
+female,more than 4 hours,online videos,above 90%,6-8 hours,weekly,3-5 hours,6,academics,20,industrial and production engineering,1,8.0-9.0,0,0,0,0,1,0,0,0
+female,less than 1 hour,online videos,above 90%,6-8 hours,never,3-5 hours,10,academics,20,civil engineering,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,2-4 hours,online videos,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,1,academics,19,information technology,4,8.0-9.0,0,0,1,0,0,0,0,0
+male,2-4 hours,coaching,below 75%,6-8 hours,daily,3-5 hours,5,academics,19,industrial and production engineering,1,8.0-9.0,0,0,0,0,0,1,0,0
+male,less than 1 hour,solo study,75-90%,6-8 hours,daily,3-5 hours,9,academics,22,industrial and production engineering,3,9.0-10.0,0,0,0,0,1,0,0,0
+male,more than 4 hours,online videos,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,21,te,2,8.0-9.0,0,0,1,0,0,0,0,0
+female,less than 1 hour,coaching,above 90%,6-8 hours,weekly,3-5 hours,6,academics,22,te,3,6.0-7.0,0,0,0,0,1,0,0,0
+male,2-4 hours,coaching,75-90%,6-8 hours,never,3-5 hours,4,academics,21,computer science engineering,2,8.0-9.0,0,0,0,0,0,0,1,0
+male,less than 1 hour,coaching,below 75%,6-8 hours,weekly,3-5 hours,4,academics,20,information technology,4,7.0-8.0,1,0,0,0,0,0,0,0
+male,more than 4 hours,solo study,75-90%,6-8 hours,daily,3-5 hours,7,academics,22,computer science engineering,3,7.0-8.0,0,0,1,0,0,0,0,0
+female,2-4 hours,coaching,75-90%,6-8 hours,never,3-5 hours,3,academics,20,data science and engineering,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,2-4 hours,coaching,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,2,academics,19,te,1,8.0-9.0,0,0,1,0,0,0,0,0
+male,2-4 hours,group study,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,5,academics,19,ice,2,8.0-9.0,1,0,0,0,0,0,0,0
+female,2-4 hours,solo study,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,6,academics,20,information technology,3,8.0-9.0,1,0,0,0,0,0,0,0
+female,more than 4 hours,online videos,75-90%,6-8 hours,daily,3-5 hours,9,academics,20,data science and engineering,2,7.0-8.0,0,0,1,0,0,0,0,0
+female,less than 1 hour,solo study,75-90%,6-8 hours,daily,3-5 hours,2,academics,19,te,4,9.0-10.0,0,0,1,0,0,0,0,0
+female,2-4 hours,coaching,75-90%,6-8 hours,never,3-5 hours,7,academics,19,industrial and production engineering,3,8.0-9.0,1,0,0,0,0,0,0,0
+male,2-4 hours,coaching,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,4,academics,22,data science and engineering,2,7.0-8.0,0,0,0,0,1,0,0,0
+female,2-4 hours,group study,75-90%,6-8 hours,weekly,3-5 hours,3,academics,22,te,2,9.0-10.0,0,0,1,0,0,0,0,0
+male,less than 1 hour,coaching,75-90%,6-8 hours,weekly,3-5 hours,5,academics,21,civil engineering,4,9.0-10.0,0,0,1,0,0,0,0,0
+female,more than 4 hours,solo study,below 75%,6-8 hours,never,3-5 hours,1,academics,22,ice,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,2-4 hours,solo study,below 75%,6-8 hours,never,3-5 hours,8,academics,21,te,2,7.0-8.0,0,0,0,0,0,1,0,0
+male,less than 1 hour,coaching,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,6,academics,21,mechanical engineering,3,7.0-8.0,0,0,0,0,0,0,1,0
+male,less than 1 hour,solo study,above 90%,6-8 hours,never,3-5 hours,4,academics,19,ice,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,online videos,75-90%,6-8 hours,never,3-5 hours,7,academics,22,mechanical engineering,3,7.0-8.0,0,0,0,0,1,0,0,0
+male,1-2 hours,online videos,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,9,academics,21,data science and engineering,3,8.0-9.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,solo study,below 75%,6-8 hours,daily,3-5 hours,8,academics,21,ice,2,8.0-9.0,0,0,1,0,0,0,0,0
+male,more than 4 hours,group study,above 90%,6-8 hours,daily,3-5 hours,8,academics,22,civil engineering,4,7.0-8.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,group study,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,21,data science and engineering,3,7.0-8.0,1,0,0,0,0,0,0,0
+female,more than 4 hours,group study,above 90%,6-8 hours,weekly,3-5 hours,8,academics,21,industrial and production engineering,3,8.0-9.0,0,0,0,0,0,1,0,0
+male,less than 1 hour,online videos,above 90%,6-8 hours,daily,3-5 hours,8,academics,20,civil engineering,2,9.0-10.0,0,0,0,0,1,0,0,0
+female,2-4 hours,online videos,below 75%,6-8 hours,never,3-5 hours,10,academics,20,civil engineering,3,7.0-8.0,0,0,0,0,0,1,0,0
+female,2-4 hours,solo study,above 90%,6-8 hours,never,3-5 hours,7,academics,19,ice,2,6.0-7.0,0,0,1,0,0,0,0,0
+male,1-2 hours,coaching,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,8,academics,20,mechanical engineering,2,7.0-8.0,0,0,0,0,0,0,1,0
+male,1-2 hours,solo study,above 90%,6-8 hours,weekly,3-5 hours,4,academics,21,te,3,7.0-8.0,1,0,0,0,0,0,0,0
+male,less than 1 hour,online videos,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,20,civil engineering,1,8.0-9.0,0,0,0,0,0,0,1,0
+female,1-2 hours,online videos,above 90%,6-8 hours,weekly,3-5 hours,1,academics,22,ice,4,8.0-9.0,0,0,1,0,0,0,0,0
+male,2-4 hours,group study,75-90%,6-8 hours,weekly,3-5 hours,7,academics,21,mechanical engineering,1,8.0-9.0,1,0,0,0,0,0,0,0
+male,1-2 hours,solo study,above 90%,6-8 hours,never,3-5 hours,5,academics,20,computer science engineering,4,8.0-9.0,1,0,0,0,0,0,0,0
+male,1-2 hours,solo study,75-90%,6-8 hours,daily,3-5 hours,1,academics,22,computer science engineering,4,6.0-7.0,1,0,0,0,0,0,0,0
+female,1-2 hours,coaching,above 90%,6-8 hours,weekly,3-5 hours,9,academics,22,industrial and production engineering,1,8.0-9.0,1,0,0,0,0,0,0,0
+male,more than 4 hours,solo study,below 75%,6-8 hours,never,3-5 hours,3,academics,22,information technology,1,7.0-8.0,0,0,0,0,0,1,0,0
+female,less than 1 hour,group study,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,2,academics,20,computer science engineering,1,8.0-9.0,1,0,0,0,0,0,0,0
+female,2-4 hours,solo study,above 90%,6-8 hours,daily,3-5 hours,5,academics,21,civil engineering,1,9.0-10.0,0,0,0,0,0,0,1,0
+male,less than 1 hour,group study,above 90%,6-8 hours,daily,3-5 hours,9,academics,19,industrial and production engineering,1,7.0-8.0,0,0,1,0,0,0,0,0
+female,less than 1 hour,group study,above 90%,6-8 hours,weekly,3-5 hours,8,academics,19,mechanical engineering,4,8.0-9.0,1,0,0,0,0,0,0,0
+male,more than 4 hours,group study,75-90%,6-8 hours,2â€“3 times a week,3-5 hours,10,academics,21,information technology,4,7.0-8.0,0,0,0,0,0,0,1,0
+female,more than 4 hours,solo study,below 75%,6-8 hours,weekly,3-5 hours,5,academics,19,mechanical engineering,3,7.0-8.0,1,0,0,0,0,0,0,0
+male,less than 1 hour,coaching,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,8,academics,19,information technology,2,6.0-7.0,0,0,0,0,1,0,0,0
+male,2-4 hours,solo study,75-90%,6-8 hours,daily,3-5 hours,8,academics,21,information technology,4,8.0-9.0,0,0,0,0,1,0,0,0
+female,2-4 hours,group study,above 90%,6-8 hours,daily,3-5 hours,1,academics,19,industrial and production engineering,1,8.0-9.0,1,0,0,0,0,0,0,0
+male,less than 1 hour,coaching,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,6,academics,22,ice,4,6.0-7.0,0,0,0,0,0,1,0,0
+male,less than 1 hour,group study,75-90%,6-8 hours,never,3-5 hours,8,academics,19,civil engineering,4,7.0-8.0,0,0,0,0,0,1,0,0
+female,2-4 hours,online videos,75-90%,6-8 hours,weekly,3-5 hours,10,academics,21,industrial and production engineering,2,6.0-7.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,group study,75-90%,6-8 hours,daily,3-5 hours,2,academics,19,industrial and production engineering,2,7.0-8.0,0,0,0,0,1,0,0,0
+male,2-4 hours,coaching,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,8,academics,21,industrial and production engineering,4,7.0-8.0,0,0,0,0,1,0,0,0
+male,more than 4 hours,online videos,below 75%,6-8 hours,daily,3-5 hours,10,academics,20,information technology,4,9.0-10.0,0,0,1,0,0,0,0,0
+male,less than 1 hour,solo study,75-90%,6-8 hours,weekly,3-5 hours,4,academics,20,civil engineering,3,7.0-8.0,0,0,0,0,1,0,0,0
+male,more than 4 hours,solo study,75-90%,6-8 hours,daily,3-5 hours,6,academics,21,industrial and production engineering,4,7.0-8.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,solo study,above 90%,6-8 hours,never,3-5 hours,9,academics,22,mechanical engineering,2,7.0-8.0,0,0,0,0,0,0,1,0
+male,more than 4 hours,group study,above 90%,6-8 hours,weekly,3-5 hours,5,academics,20,computer science engineering,2,6.0-7.0,0,0,0,0,0,1,0,0
+male,less than 1 hour,online videos,above 90%,6-8 hours,weekly,3-5 hours,3,academics,21,information technology,1,8.0-9.0,0,0,0,0,1,0,0,0
+male,more than 4 hours,online videos,75-90%,6-8 hours,never,3-5 hours,1,academics,22,te,1,7.0-8.0,0,0,0,0,0,0,1,0
+male,2-4 hours,online videos,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,4,academics,22,mechanical engineering,4,7.0-8.0,0,0,0,0,0,1,0,0
+female,more than 4 hours,solo study,above 90%,6-8 hours,daily,3-5 hours,5,academics,19,data science and engineering,4,9.0-10.0,0,0,0,0,1,0,0,0
+female,2-4 hours,coaching,above 90%,6-8 hours,weekly,3-5 hours,3,academics,22,computer science engineering,3,8.0-9.0,0,0,1,0,0,0,0,0
+male,1-2 hours,coaching,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,7,academics,20,mechanical engineering,1,8.0-9.0,0,0,1,0,0,0,0,0
+female,more than 4 hours,online videos,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,9,academics,22,information technology,2,7.0-8.0,0,0,0,0,0,1,0,0
+male,1-2 hours,solo study,below 75%,6-8 hours,2â€“3 times a week,3-5 hours,10,academics,20,computer science engineering,4,7.0-8.0,0,0,0,0,1,0,0,0
+male,less than 1 hour,solo study,above 90%,6-8 hours,never,3-5 hours,9,academics,22,ice,2,8.0-9.0,0,0,1,0,0,0,0,0
+male,more than 4 hours,solo study,75-90%,6-8 hours,weekly,3-5 hours,9,academics,20,civil engineering,2,7.0-8.0,0,0,1,0,0,0,0,0
+female,1-2 hours,group study,above 90%,6-8 hours,2â€“3 times a week,3-5 hours,3,academics,19,industrial and production engineering,3,7.0-8.0,0,0,1,0,0,0,0,0
