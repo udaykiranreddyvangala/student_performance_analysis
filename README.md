@@ -1,157 +1,108 @@
-# Student Lifestyle & Performance Insights
+Student Lifestyle & Performance Insights
 
-## Overview
+1. Introduction:
 
-This project explores how student lifestyle habits, psychological stressors, and coping mechanisms impact academic performance. Using a cleaned student survey dataset, the analysis applies **Data Mining**, **Exploratory Data Analysis (EDA)**, statistical modeling, and visualization techniques to identify the strongest predictors of **CGPA** and **stress levels**. :contentReference[oaicite:0]{index=0}
+Student well-being and academic performance are strongly influenced by lifestyle habits, psychological factors, and coping mechanisms. Understanding these relationships helps educational institutions design better support systems for students.
+This project analyzes a cleaned student survey dataset containing academic indicators, stress levels, lifestyle habits, and coping strategies. Using exploratory data analysis (EDA), correlation modelling, and visualization techniques, we study how these variables interact and identify the strongest predictors of academic performance and stress.
 
-The project aims to answer:
+The goal is to derive meaningful insights such as:
+•	What factors most strongly influence student CGPA?
+•	Which habits correlate with high or low stress?
+•	Which coping methods are most effective?
+•	How academic performance and stress vary across branches and study years.
 
-- What factors most strongly influence student CGPA?
-- Which habits are linked with higher stress?
-- Which coping methods are most effective?
-- How do stress and academic performance vary across branches and study years?
+2. Methodology
 
----
+2.1 Dataset Overview
 
-## Dataset
+The dataset (cleaned_student_survey.csv) includes:
+•	Academic variables: CGPA, study time, attendance
+•	Lifestyle variables: sleep hours, screen time, exercise frequency
+•	Psychological variables: stress levels
+•	Demographics: gender, branch, age, year of study
+•	Coping mechanisms: encoded as binary indicators (music, gaming, meditation, social support, etc.)
 
-File Used: `cleaned_student_survey.csv`
+2.2 Preprocessing Steps
 
-The dataset includes:
+•	Removed inconsistent/missing values.
+•	Converted categorical variables (gender, branch, year) into labeled factors.
+•	Binary-encoded coping methods (0 = no, 1 = yes).
+•	Normalized numeric variables where necessary (sleep, screen time, CGPA).
+•	Standardized column names for uniformity.
 
-- **Academic Variables:** CGPA, study time, attendance
-- **Lifestyle Variables:** Sleep hours, screen time, exercise frequency
-- **Psychological Variables:** Stress levels
-- **Demographics:** Gender, branch, age, year of study
-- **Coping Methods:** Music, gaming, meditation, yoga, social support, etc. :contentReference[oaicite:1]{index=1}
 
----
+2.3 Analysis Workflow
 
-## Project Workflow
+1.	Correlation Analysis: Heatmap + qGraph network to identify major variable clusters.
+2.	Visualization: 12 key plots including scatterplots, bar charts, boxplots, and 3D visualizations.
+3.	Statistical Modelling: Regression-based trend estimation for academic and stress predictors.
+4.	Comparative Analysis: Gender-wise, branch-wise, and year-wise comparisons.
+5.	Coping Effectiveness Assessment: Stress distribution across coping strategies.
 
-### 1. Data Preprocessing
+3. Results
 
-- Removed inconsistent and missing values
-- Standardized column names
-- Encoded categorical variables (gender, branch, year)
-- Binary encoded coping strategies
-- Normalized numerical variables such as sleep hours, screen time, and CGPA :contentReference[oaicite:2]{index=2}
+3.1 Correlation Insights
+•	CGPA strongly correlates with:
+o	Higher daily study time
+o	Higher attendance percentage
+•	Stress strongly correlates with:
+o	Lower sleep duration
+o	Higher screen time
+•	Coping strategies individually show weak correlations, indicating their effects are qualitative rather than numerical.
 
-### 2. Exploratory Data Analysis
+3.2 Stress vs CGPA
+A downward regression slope indicates:
+•	Higher stress levels → Lower CGPA
+•	No major gender difference in this relationship.
 
-- Correlation heatmaps
-- qGraph network relationships
-- Scatter plots
-- Bar charts
-- Box plots
-- 3D visualizations
+3.3 Screen Time vs CGPA
+•	Higher screen time associates with a decrease in CGPA.
+•	Trend inconsistent across genders, majorly holds for female.
 
-### 3. Statistical Modeling
+3.4 Source of Stress
+•	Academics is the dominant stress cause for both genders.
+•	Financial/social stressors are significantly lower.
 
-- Regression trend estimation
-- Predictor analysis for CGPA and stress
+3.5 3D Stress Interaction (Sleep × Screen Time × Stress)
+•	High stress clusters where:
+o	Sleep is low
+o	Screen time is high
+•	Indicates lifestyle habits jointly influence stress.
+3.6 Coping Method Effectiveness
+Lowest average stress:
+•	Meditation
+•	Yoga
+•	Listening to music
+•	Speaking with friends/family
+Highest stress:
+•	Gaming
+•	No coping method
+Mindfulness + social support are the most effective coping strategies.
 
-### 4. Comparative Analysis
+3.7 Branch-wise Comparison
+•	CSE/IT students have:
+o	Higher stress
+o	Higher CGPA
+•	Suggests higher competitiveness and workload.
 
-- Gender-wise comparison
-- Branch-wise comparison
-- Year-wise comparison
+3.12 Modelling Summary
+Best predictors of Stress:
+•	Sleep hours (−ve)
+•	Screen time (+ve)
+•	Coping style
+Best predictors of CGPA:
+•	Study time (+ve)
+•	Attendance (+ve)
+•	Exercise frequency (indirect effect)
 
----
+4. Conclusion
 
-## Key Insights
+This project shows clear and interpretable relationships between academic performance, stress, and lifestyle habits among students:
+•	Stress is significantly reduced by adequate sleep, reduced screen time, and regular exercise.
+•	Coping strategies matter — mindfulness and social support outperform gaming or doing nothing.
+•	Combined lifestyle and academic variables provide strong predictive power for both stress and CGPA.
+•	Academics is the dominant stress cause for both genders.
 
-## Academic Performance Predictors
-
-Strongest positive predictors of CGPA:
-
-- Higher daily study time
-- Better attendance percentage
-- Regular exercise (indirect effect)
-
-## Stress Predictors
-
-Strongest contributors to stress:
-
-- Lower sleep duration
-- Higher screen time
-- Poor coping mechanisms
-
-## Stress vs CGPA
-
-- Higher stress levels are associated with lower CGPA
-- Similar pattern across genders
-
-## Branch-wise Trends
-
-- CSE / IT students reported:
-  - Higher stress levels
-  - Higher CGPA
-
-This suggests a competitive academic environment.
-
-## Coping Strategy Effectiveness
-
-Most effective stress reducers:
-
-- Meditation
-- Yoga
-- Listening to music
-- Talking with friends/family
-
-Least effective:
-
-- Gaming
-- No coping strategy :contentReference[oaicite:3]{index=3}
-
----
-
-## Visualizations Included
-
-- Correlation Heatmap
-- CGPA vs Study Time
-- Stress vs Sleep Hours
-- Screen Time vs CGPA
-- Gender-wise Comparisons
-- Branch-wise Stress Levels
-- Year-wise Performance
-- 3D Plot: Sleep × Screen Time × Stress
-- Regression Trend Charts
-
----
-
-## Tools & Technologies
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Statistical Modeling
-- Data Mining Techniques
-
----
-
-## Results Summary
-
-This project demonstrates that:
-
-- Better sleep and healthier routines reduce stress
-- High screen time negatively affects academic performance
-- Mindfulness and social support outperform passive coping strategies
-- Lifestyle and academic factors together strongly predict student success :contentReference[oaicite:4]{index=4}
-
----
-
-## Future Improvements
-
-- Build ML model to predict CGPA
-- Stress classification system
-- Power BI dashboard
-- Personalized student wellness recommendations
-
----
 
 ## Author
 
